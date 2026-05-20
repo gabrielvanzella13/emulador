@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telnet Client</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="send">Enviar</string>
+    <string name="hostname">Hostname ou IP</string>
+    <string name="port">Porta</string>
+    <string name="username">Usuário</string>
+    <string name="password">Senha</string>
+    <string name="terminal">Terminal</string>
+    <string name="error_hostname">Digite o hostname/IP</string>
+    <string name="error_username">Digite o usuário</string>
+    <string name="error_password">Digite a senha</string>
+</resources>
